@@ -1,16 +1,14 @@
-## Hi there 👋
+# 张顺 · Shun Zhang
 
-<!--
-**shunzai-ru/shunzai-ru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**China–Russia Industrial Trade Bridge | 中俄工业贸易桥梁**
 
-Here are some ideas to get you started:
+13 years in Russia. Shenzhen electronics manufacturing + EAC/customs/import process.
+在俄罗斯学习生活13年，现于深圳做电子制造与俄罗斯市场合规。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔌 Shenzhen PCBA / electronics procurement consulting for Russian clients
+- 📋 EAC certification, customs and import document process for Chinese factories
+- 🇷🇺 Daily Russian-learning series for Chinese learners
+- 🤖 AI tools tested in practice, conclusions first, pitfalls written plainly
+
+## Toolbox / 工具箱
+Practical tools I use and share — see pinned repositories below.
